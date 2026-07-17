@@ -1,0 +1,3 @@
+Hussnain,26,desert,Lost
+hussnain,158,optimization,Won
+hussnina,0,iron,Lost
